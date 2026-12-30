@@ -1,0 +1,2 @@
+recursive-include report_guard *.py *.txt *.json
+include requirements.txt
